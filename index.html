@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Localidades da EngNet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="logo">
+            <img src="./assets/img/logo1.png" alt="EngNet" class="logo"/>
+        </div>
+        <h1>Plataforma de localidades da EngNet</h1>
+    </header>
+
+    <main class="dashboard">
+        <section class="summary-cards">
+            <details id="uf-accordion" class="custom-accordion">
+                <summary id="uf-summary">Selecione uma UF</summary>
+                <ul id="uf-list" class="uf-options">
+                    </ul>
+            </details>
+
+            <div class="kpi-container">
+                <div class="kpi-card">
+                    <span class="kpi-label">ID da UF</span>
+                    <strong id="kpi-id">-</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Total de cidades encontradas</span>
+                    <strong id="kpi-count">0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="data-section">
+            <div class="filter-container">
+                <input type="text" id="city-filter" placeholder="Buscar município na tabela..." disabled>
+            </div>
+
+            <div class="table-container">
+                <div id="city-grid" class="city-grid">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
